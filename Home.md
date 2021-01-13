@@ -18,3 +18,10 @@ load the bootstrap then run the bootstrap
 * i is inspect.  takes u(p) for up d(own) for down otherwise says what's in front
 * s for select.  enter a slot number, default is 1
 * m is mine a block.  takes u(p) for up d(own) for down otherwise mines what's in front
+
+
+MY MINING COMMAND
+
+chunk loader radius 9 in axis
+
+`q -dim 120 2 70  -invert f -oreQuarry t -blacklist skip.txt -dumpCompareItems t -lava 16 -lavabuffer 1000`
