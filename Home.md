@@ -3,9 +3,9 @@ Welcome to the Civils_Progs wiki!
 
 load the bootstrap then run the bootstrap
 
-`wget https://raw.githubusercontent.com/scrouds1/Civils_Progs/master/q/bootstrap bootstrap
+`wget https://raw.githubusercontent.com/scrouds1/Civils_Progs/master/q/bootstrap bootstrap`
 
-bootstrap`
+`bootstrap`
 
 * u for up - digs and takes a number parameter
 * d for down  - digs and takes a number parameter
