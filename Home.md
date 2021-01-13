@@ -14,7 +14,7 @@ load the bootstrap then run the bootstrap
 * r for right
 * l for left
 * q is the quarry program from civil
-* p is to place a block.  takes u(p) for up d(own) for down otherwise says what's in front
+* p is to place a block.  takes u(p) for up d(own) for down otherwise places in front
 * i is inspect.  takes u(p) for up d(own) for down otherwise says what's in front
 * s for select.  enter a slot number, default is 1
-
+* m is mine a block.  takes u(p) for up d(own) for down otherwise mines what's in front
