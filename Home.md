@@ -24,3 +24,5 @@ MY MINING COMMAND
 chunk loader radius 9 in axis
 
 `q -dim 120 2 70  -invert f -oreQuarry t -blacklist skip.txt -dumpCompareItems t `
+
+this  runs the q (quarry) program, setting dimesntions at length, width, height.  Then whether to invert.  f means go down, t means to go up.  always keep the oreQuarry, blacklist and dump compare flags
