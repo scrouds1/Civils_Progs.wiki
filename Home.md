@@ -23,4 +23,4 @@ MY MINING COMMAND
 
 chunk loader radius 9 in axis
 
-`q -dim 120 2 70  -invert f -oreQuarry t -blacklist skip.txt -dumpCompareItems t -lava 16 -lavabuffer 1000`
+`q -dim 120 2 70  -invert f -oreQuarry t -blacklist skip.txt -dumpCompareItems t `
